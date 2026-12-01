@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T00:44:55Z",
+  "updatedAt": "2026-12-01T07:12:06Z",
   "count": 1610,
   "games": [
     {
@@ -8,15 +8,15 @@
       "tier": 1,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将会免",
-      "statusDisplay": "即将会免",
-      "statusDate": "2026年12月1日",
+      "statusName": "领取中",
+      "statusDisplay": "会免领取中",
+      "statusDate": "2027年1月5日",
       "versions": [
         "PS4",
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/UP0002-PPSA18010_00-TH34RSTNDBUNDL01",
-      "color": 2
+      "color": 7
     },
     {
       "recordId": "reczz28dyrdjfjiG",
@@ -24,15 +24,15 @@
       "tier": 1,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将会免",
-      "statusDisplay": "即将会免",
-      "statusDate": "2026年12月1日",
+      "statusName": "领取中",
+      "statusDisplay": "会免领取中",
+      "statusDate": "2027年1月5日",
       "versions": [
         "PS4",
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/HP0700-PPSA08585_00-DRAGONBALLXV2002",
-      "color": 2
+      "color": 7
     },
     {
       "recordId": "reczz28eEq49ccCA",
@@ -40,15 +40,15 @@
       "tier": 1,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将会免",
-      "statusDisplay": "即将会免",
-      "statusDate": "2026年12月1日",
+      "statusName": "领取中",
+      "statusDisplay": "会免领取中",
+      "statusDate": "2027年1月5日",
       "versions": [
         "PS4",
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/EP0096-PPSA35154_00-HNREMASTERED0000",
-      "color": 2
+      "color": 7
     },
     {
       "recordId": "reczz28dyrdjgxuk",
@@ -56,14 +56,14 @@
       "tier": 1,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将会免",
-      "statusDisplay": "即将会免",
-      "statusDate": "2026年12月1日",
+      "statusName": "领取中",
+      "statusDisplay": "会免领取中",
+      "statusDate": "2027年1月5日",
       "versions": [
         "PS4"
       ],
-      "psstore": "",
-      "color": 2
+      "psstore": "https://store.playstation.com/en-us/product/UP1192-CUSA40994_00-AMNESIATHEBUNKER",
+      "color": 7
     },
     {
       "recordId": "reczz28YCDVtjsup",
