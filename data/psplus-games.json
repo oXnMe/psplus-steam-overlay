@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:12:06Z",
+  "updatedAt": "2026-12-02T14:02:38Z",
   "count": 1610,
   "games": [
     {
@@ -226,15 +226,15 @@
       "tier": 1,
       "month": "2026年11月",
       "monthSort": "2026-11",
-      "statusName": "领取中",
-      "statusDisplay": "会免领取中",
+      "statusName": "截止领取",
+      "statusDisplay": "会免过",
       "statusDate": "2026年12月1日",
       "versions": [
         "PS4",
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/EP4062-PPSA03099_00-DI2MAINSIEEPS500",
-      "color": 7
+      "color": 5
     },
     {
       "recordId": "reczz28SsnbVCJ3P",
@@ -242,15 +242,15 @@
       "tier": 1,
       "month": "2026年11月",
       "monthSort": "2026-11",
-      "statusName": "领取中",
-      "statusDisplay": "会免领取中",
+      "statusName": "截止领取",
+      "statusDisplay": "会免过",
       "statusDate": "2026年12月1日",
       "versions": [
         "PS4",
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/EP1875-PPSA27587_00-0678799933389573",
-      "color": 7
+      "color": 5
     },
     {
       "recordId": "reczz28SsnbVBEcR",
@@ -258,14 +258,14 @@
       "tier": 1,
       "month": "2026年11月",
       "monthSort": "2026-11",
-      "statusName": "领取中",
-      "statusDisplay": "会免领取中",
+      "statusName": "截止领取",
+      "statusDisplay": "会免过",
       "statusDate": "2026年12月1日",
       "versions": [
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/EP8909-PPSA25758_00-0047300101977880",
-      "color": 7
+      "color": 5
     },
     {
       "recordId": "reczz28V8HGiF4OI",
@@ -273,14 +273,14 @@
       "tier": 1,
       "month": "2026年11月",
       "monthSort": "2026-11",
-      "statusName": "领取中",
-      "statusDisplay": "会免领取中",
+      "statusName": "截止领取",
+      "statusDisplay": "会免过",
       "statusDate": "2026年12月1日",
       "versions": [
         "PS4"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/EP0096-CUSA25165_00-0482907501575646",
-      "color": 7
+      "color": 5
     },
     {
       "recordId": "reczz28NLPDp2HOL",
