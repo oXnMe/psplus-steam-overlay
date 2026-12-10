@@ -1,7 +1,191 @@
 {
-  "updatedAt": "2026-12-02T14:02:38Z",
-  "count": 1610,
+  "updatedAt": "2026-12-10T06:23:44Z",
+  "count": 1622,
   "games": [
+    {
+      "recordId": "reczz28jfifN6Grq",
+      "steamAppId": "1895880",
+      "tier": 3,
+      "month": "2026年12月",
+      "monthSort": "2026-12",
+      "statusName": "即将入库",
+      "statusDisplay": "即将入库",
+      "statusDate": "2026年12月15日",
+      "versions": [
+        "PS4",
+        "PS5"
+      ],
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/HP9000-PPSA01476_00-RATCHETCLANKRIFT",
+      "color": 2
+    },
+    {
+      "recordId": "reczz28jfifN7LAh",
+      "steamAppId": "3180240",
+      "tier": 3,
+      "month": "2026年12月",
+      "monthSort": "2026-12",
+      "statusName": "即将入库",
+      "statusDisplay": "即将入库",
+      "statusDate": "2026年12月15日",
+      "versions": [
+        "PS4",
+        "PS5"
+      ],
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/UP7818-PPSA25646_00-0489727546626150",
+      "color": 2
+    },
+    {
+      "recordId": "reczz28jfifN7034",
+      "steamAppId": null,
+      "tier": 2,
+      "month": "2026年12月",
+      "monthSort": "2026-12",
+      "statusName": "即将入库",
+      "statusDisplay": "即将入库",
+      "statusDate": "2026年12月15日",
+      "versions": [
+        "PS5"
+      ],
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/HP9000-PPSA21568_00-0000000000000000",
+      "color": 2
+    },
+    {
+      "recordId": "reczz28jfifN8O2V",
+      "steamAppId": "2384580",
+      "tier": 2,
+      "month": "2026年12月",
+      "monthSort": "2026-12",
+      "statusName": "即将入库",
+      "statusDisplay": "即将入库",
+      "statusDate": "2026年12月15日",
+      "versions": [
+        "PS5"
+      ],
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/HP0106-PPSA15973_00-DWORIGINSGAME000",
+      "color": 2
+    },
+    {
+      "recordId": "reczz28jfifN6xVZ",
+      "steamAppId": "1328670",
+      "tier": 2,
+      "month": "2026年12月",
+      "monthSort": "2026-12",
+      "statusName": "即将入库",
+      "statusDisplay": "即将入库",
+      "statusDate": "2026年12月15日",
+      "versions": [
+        "PS4"
+      ],
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/EP0006-CUSA19515_00-METR000000000000",
+      "color": 2
+    },
+    {
+      "recordId": "reczz28jfkxO0TpK",
+      "steamAppId": "1328670",
+      "tier": 2,
+      "month": "2026年12月",
+      "monthSort": "2026-12",
+      "statusName": "即将入库",
+      "statusDisplay": "即将入库",
+      "statusDate": "2026年12月15日",
+      "versions": [
+        "PS4"
+      ],
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/EP0006-CUSA19515_00-METR000000000000",
+      "color": 2
+    },
+    {
+      "recordId": "reczz28jfkxO2ihQ",
+      "steamAppId": "1328670",
+      "tier": 2,
+      "month": "2026年12月",
+      "monthSort": "2026-12",
+      "statusName": "即将入库",
+      "statusDisplay": "即将入库",
+      "statusDate": "2026年12月15日",
+      "versions": [
+        "PS4"
+      ],
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/EP0006-CUSA19515_00-METR000000000000",
+      "color": 2
+    },
+    {
+      "recordId": "reczz28jfkxO2J6N",
+      "steamAppId": "1328670",
+      "tier": 2,
+      "month": "2026年12月",
+      "monthSort": "2026-12",
+      "statusName": "即将入库",
+      "statusDisplay": "即将入库",
+      "statusDate": "2026年12月15日",
+      "versions": [
+        "PS4"
+      ],
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/EP0006-CUSA19515_00-METR000000000000",
+      "color": 2
+    },
+    {
+      "recordId": "reczz28jfkxO1Zq3",
+      "steamAppId": "1969370",
+      "tier": 2,
+      "month": "2026年12月",
+      "monthSort": "2026-12",
+      "statusName": "即将入库",
+      "statusDisplay": "即将入库",
+      "statusDate": "2026年12月15日",
+      "versions": [
+        "PS4",
+        "PS5"
+      ],
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/HB1567-PPSA29143_00-LEGOPARTYSIEJA00",
+      "color": 2
+    },
+    {
+      "recordId": "reczz28jfifN9Apo",
+      "steamAppId": "2753970",
+      "tier": 2,
+      "month": "2026年12月",
+      "monthSort": "2026-12",
+      "statusName": "即将入库",
+      "statusDisplay": "即将入库",
+      "statusDate": "2026年12月15日",
+      "versions": [
+        "PS4",
+        "PS5"
+      ],
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/JP1561-PPSA32625_00-MARVELADOTEMUPS5",
+      "color": 2
+    },
+    {
+      "recordId": "reczz28jfifN9EyU",
+      "steamAppId": "1601570",
+      "tier": 2,
+      "month": "2026年12月",
+      "monthSort": "2026-12",
+      "statusName": "即将入库",
+      "statusDisplay": "即将入库",
+      "statusDate": "2026年12月15日",
+      "versions": [
+        "PS5"
+      ],
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/EP4361-PPSA16033_00-0158231446437401",
+      "color": 2
+    },
+    {
+      "recordId": "reczz28jfifN7MX6",
+      "steamAppId": "2016460",
+      "tier": 2,
+      "month": "2026年12月",
+      "monthSort": "2026-12",
+      "statusName": "即将入库",
+      "statusDisplay": "即将入库",
+      "statusDate": "2026年12月15日",
+      "versions": [
+        "PS5"
+      ],
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/UP4581-PPSA21218_00-TOTSGAME0000SIEA",
+      "color": 2
+    },
     {
       "recordId": "reczz28dyrdjfS5f",
       "steamAppId": "2545710",
