@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-10T06:23:44Z",
-  "count": 1622,
+  "updatedAt": "2026-12-11T08:10:35Z",
+  "count": 1625,
   "games": [
     {
       "recordId": "reczz28jfifN6Grq",
-      "steamAppId": "1895880",
+      "steamAppId": null,
       "tier": 3,
       "month": "2026年12月",
       "monthSort": "2026-12",
@@ -12,8 +12,7 @@
       "statusDisplay": "即将入库",
       "statusDate": "2026年12月15日",
       "versions": [
-        "PS4",
-        "PS5"
+        "PS4"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/HP9000-PPSA01476_00-RATCHETCLANKRIFT",
       "color": 2
@@ -81,7 +80,7 @@
     },
     {
       "recordId": "reczz28jfkxO0TpK",
-      "steamAppId": "1328670",
+      "steamAppId": null,
       "tier": 2,
       "month": "2026年12月",
       "monthSort": "2026-12",
@@ -96,7 +95,7 @@
     },
     {
       "recordId": "reczz28jfkxO2ihQ",
-      "steamAppId": "1328670",
+      "steamAppId": null,
       "tier": 2,
       "month": "2026年12月",
       "monthSort": "2026-12",
@@ -111,7 +110,7 @@
     },
     {
       "recordId": "reczz28jfkxO2J6N",
-      "steamAppId": "1328670",
+      "steamAppId": null,
       "tier": 2,
       "month": "2026年12月",
       "monthSort": "2026-12",
@@ -12392,6 +12391,51 @@
     },
     {
       "recordId": "recv841yeSKoZ6",
+      "steamAppId": "1328670",
+      "tier": 1,
+      "month": "2022年12月",
+      "monthSort": "2022-12",
+      "statusName": "截止领取",
+      "statusDisplay": "会免过",
+      "statusDate": "2023年1月3日",
+      "versions": [
+        "PS4"
+      ],
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/EP0006-CUSA19515_00-METR000000000000",
+      "color": 5
+    },
+    {
+      "recordId": "reczz28k8o6z8iK9",
+      "steamAppId": "1328670",
+      "tier": 1,
+      "month": "2022年12月",
+      "monthSort": "2022-12",
+      "statusName": "截止领取",
+      "statusDisplay": "会免过",
+      "statusDate": "2023年1月3日",
+      "versions": [
+        "PS4"
+      ],
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/EP0006-CUSA19515_00-METR000000000000",
+      "color": 5
+    },
+    {
+      "recordId": "reczz28k8o6zCtZO",
+      "steamAppId": "1328670",
+      "tier": 1,
+      "month": "2022年12月",
+      "monthSort": "2022-12",
+      "statusName": "截止领取",
+      "statusDisplay": "会免过",
+      "statusDate": "2023年1月3日",
+      "versions": [
+        "PS4"
+      ],
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/EP0006-CUSA19515_00-METR000000000000",
+      "color": 5
+    },
+    {
+      "recordId": "reczz28k8o6zC1Ow",
       "steamAppId": "1328670",
       "tier": 1,
       "month": "2022年12月",
