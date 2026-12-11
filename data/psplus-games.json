@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:10:35Z",
+  "updatedAt": "2026-12-11T08:40:02Z",
   "count": 1625,
   "games": [
     {
@@ -12,9 +12,10 @@
       "statusDisplay": "即将入库",
       "statusDate": "2026年12月15日",
       "versions": [
-        "PS4"
+        "PS4",
+        "PS5"
       ],
-      "psstore": "https://store.playstation.com/zh-hans-hk/product/HP9000-PPSA01476_00-RATCHETCLANKRIFT",
+      "psstore": "",
       "color": 2
     },
     {
@@ -12406,7 +12407,7 @@
     },
     {
       "recordId": "reczz28k8o6z8iK9",
-      "steamAppId": "1328670",
+      "steamAppId": null,
       "tier": 1,
       "month": "2022年12月",
       "monthSort": "2022-12",
@@ -12421,7 +12422,7 @@
     },
     {
       "recordId": "reczz28k8o6zCtZO",
-      "steamAppId": "1328670",
+      "steamAppId": null,
       "tier": 1,
       "month": "2022年12月",
       "monthSort": "2022-12",
@@ -12436,7 +12437,7 @@
     },
     {
       "recordId": "reczz28k8o6zC1Ow",
-      "steamAppId": "1328670",
+      "steamAppId": null,
       "tier": 1,
       "month": "2022年12月",
       "monthSort": "2022-12",
