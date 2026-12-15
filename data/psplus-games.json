@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:40:02Z",
+  "updatedAt": "2026-12-15T06:52:28Z",
   "count": 1625,
   "games": [
     {
@@ -8,15 +8,15 @@
       "tier": 3,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将入库",
-      "statusDisplay": "即将入库",
+      "statusName": "在库",
+      "statusDisplay": "在库",
       "statusDate": "2026年12月15日",
       "versions": [
         "PS4",
         "PS5"
       ],
-      "psstore": "",
-      "color": 2
+      "psstore": "https://store.playstation.com/zh-hans-hk/product/UP9000-PPSA31556_00-SCUS971990000000",
+      "color": 7
     },
     {
       "recordId": "reczz28jfifN7LAh",
@@ -24,15 +24,15 @@
       "tier": 3,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将入库",
-      "statusDisplay": "即将入库",
+      "statusName": "在库",
+      "statusDisplay": "在库",
       "statusDate": "2026年12月15日",
       "versions": [
         "PS4",
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/UP7818-PPSA25646_00-0489727546626150",
-      "color": 2
+      "color": 7
     },
     {
       "recordId": "reczz28jfifN7034",
@@ -40,14 +40,14 @@
       "tier": 2,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将入库",
-      "statusDisplay": "即将入库",
+      "statusName": "在库",
+      "statusDisplay": "在库",
       "statusDate": "2026年12月15日",
       "versions": [
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/HP9000-PPSA21568_00-0000000000000000",
-      "color": 2
+      "color": 7
     },
     {
       "recordId": "reczz28jfifN8O2V",
@@ -55,14 +55,14 @@
       "tier": 2,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将入库",
-      "statusDisplay": "即将入库",
+      "statusName": "在库",
+      "statusDisplay": "在库",
       "statusDate": "2026年12月15日",
       "versions": [
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/HP0106-PPSA15973_00-DWORIGINSGAME000",
-      "color": 2
+      "color": 7
     },
     {
       "recordId": "reczz28jfifN6xVZ",
@@ -70,14 +70,14 @@
       "tier": 2,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将入库",
-      "statusDisplay": "即将入库",
+      "statusName": "在库",
+      "statusDisplay": "在库",
       "statusDate": "2026年12月15日",
       "versions": [
         "PS4"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/EP0006-CUSA19515_00-METR000000000000",
-      "color": 2
+      "color": 7
     },
     {
       "recordId": "reczz28jfkxO0TpK",
@@ -85,14 +85,14 @@
       "tier": 2,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将入库",
-      "statusDisplay": "即将入库",
+      "statusName": "在库",
+      "statusDisplay": "在库",
       "statusDate": "2026年12月15日",
       "versions": [
         "PS4"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/EP0006-CUSA19515_00-METR000000000000",
-      "color": 2
+      "color": 7
     },
     {
       "recordId": "reczz28jfkxO2ihQ",
@@ -100,14 +100,14 @@
       "tier": 2,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将入库",
-      "statusDisplay": "即将入库",
+      "statusName": "在库",
+      "statusDisplay": "在库",
       "statusDate": "2026年12月15日",
       "versions": [
         "PS4"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/EP0006-CUSA19515_00-METR000000000000",
-      "color": 2
+      "color": 7
     },
     {
       "recordId": "reczz28jfkxO2J6N",
@@ -115,14 +115,14 @@
       "tier": 2,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将入库",
-      "statusDisplay": "即将入库",
+      "statusName": "在库",
+      "statusDisplay": "在库",
       "statusDate": "2026年12月15日",
       "versions": [
         "PS4"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/EP0006-CUSA19515_00-METR000000000000",
-      "color": 2
+      "color": 7
     },
     {
       "recordId": "reczz28jfkxO1Zq3",
@@ -130,15 +130,15 @@
       "tier": 2,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将入库",
-      "statusDisplay": "即将入库",
+      "statusName": "在库",
+      "statusDisplay": "在库",
       "statusDate": "2026年12月15日",
       "versions": [
         "PS4",
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/HB1567-PPSA29143_00-LEGOPARTYSIEJA00",
-      "color": 2
+      "color": 7
     },
     {
       "recordId": "reczz28jfifN9Apo",
@@ -146,15 +146,15 @@
       "tier": 2,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将入库",
-      "statusDisplay": "即将入库",
+      "statusName": "在库",
+      "statusDisplay": "在库",
       "statusDate": "2026年12月15日",
       "versions": [
         "PS4",
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/JP1561-PPSA32625_00-MARVELADOTEMUPS5",
-      "color": 2
+      "color": 7
     },
     {
       "recordId": "reczz28jfifN9EyU",
@@ -162,14 +162,14 @@
       "tier": 2,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将入库",
-      "statusDisplay": "即将入库",
+      "statusName": "在库",
+      "statusDisplay": "在库",
       "statusDate": "2026年12月15日",
       "versions": [
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/EP4361-PPSA16033_00-0158231446437401",
-      "color": 2
+      "color": 7
     },
     {
       "recordId": "reczz28jfifN7MX6",
@@ -177,14 +177,14 @@
       "tier": 2,
       "month": "2026年12月",
       "monthSort": "2026-12",
-      "statusName": "即将入库",
-      "statusDisplay": "即将入库",
+      "statusName": "在库",
+      "statusDisplay": "在库",
       "statusDate": "2026年12月15日",
       "versions": [
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/UP4581-PPSA21218_00-TOTSGAME0000SIEA",
-      "color": 2
+      "color": 7
     },
     {
       "recordId": "reczz28dyrdjfS5f",
@@ -2234,15 +2234,15 @@
       "tier": 2,
       "month": "2026年1月",
       "monthSort": "2026-01",
-      "statusName": "在库",
-      "statusDisplay": "在库",
-      "statusDate": "2026年1月20日",
+      "statusName": "即将出库",
+      "statusDisplay": "即将出库",
+      "statusDate": "2027年1月19日",
       "versions": [
         "PS4",
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/HP0102-PPSA01559_00-VILLAGEFULLGAMEX",
-      "color": 7
+      "color": 3
     },
     {
       "recordId": "recv8ePaKC9xjT",
@@ -2250,15 +2250,15 @@
       "tier": 2,
       "month": "2026年1月",
       "monthSort": "2026-01",
-      "statusName": "在库",
-      "statusDisplay": "在库",
-      "statusDate": "2026年1月20日",
+      "statusName": "即将出库",
+      "statusDisplay": "即将出库",
+      "statusDate": "2027年1月19日",
       "versions": [
         "PS4",
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/JP0177-PPSA06433_00-LIKEADRAGON8000A",
-      "color": 7
+      "color": 3
     },
     {
       "recordId": "recv8ePaKCY6z1",
@@ -2456,15 +2456,15 @@
       "tier": 2,
       "month": "2025年12月",
       "monthSort": "2025-12",
-      "statusName": "即将出库",
-      "statusDisplay": "即将出库",
+      "statusName": "已出库",
+      "statusDisplay": "已出库",
       "statusDate": "2026年12月15日",
       "versions": [
         "PS4",
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/HP0177-PPSA08680_00-GBRELINKDGTLSTD1",
-      "color": 3
+      "color": 5
     },
     {
       "recordId": "rec26BbSD54ej1",
@@ -4946,15 +4946,15 @@
       "tier": 2,
       "month": "2025年2月",
       "monthSort": "2025-02",
-      "statusName": "即将出库",
-      "statusDisplay": "即将出库",
+      "statusName": "已出库",
+      "statusDisplay": "已出库",
       "statusDate": "2026年12月15日",
       "versions": [
         "PS4",
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/UP6659-PPSA16663_00-0205179158808650",
-      "color": 3
+      "color": 5
     },
     {
       "recordId": "recv83nQgy9aJ1",
@@ -4962,15 +4962,15 @@
       "tier": 2,
       "month": "2025年2月",
       "monthSort": "2025-02",
-      "statusName": "在库",
-      "statusDisplay": "在库",
-      "statusDate": "2025年2月18日",
+      "statusName": "即将出库",
+      "statusDisplay": "即将出库",
+      "statusDate": "2027年1月19日",
       "versions": [
         "PS4",
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/HP5249-PPSA15719_00-0942113618876530",
-      "color": 7
+      "color": 3
     },
     {
       "recordId": "recv83nQgyzJyW",
@@ -6702,15 +6702,15 @@
       "tier": 2,
       "month": "2024年7月",
       "monthSort": "2024-07",
-      "statusName": "在库",
-      "statusDisplay": "在库",
-      "statusDate": "2024年7月16日",
+      "statusName": "即将出库",
+      "statusDisplay": "即将出库",
+      "statusDate": "2027年1月19日",
       "versions": [
         "PS4",
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/JP0507-PPSA07578_00-NOMOREHEROES3002",
-      "color": 7
+      "color": 3
     },
     {
       "recordId": "recv83nQgyycF0",
@@ -9653,15 +9653,15 @@
       "tier": 2,
       "month": "2023年9月",
       "monthSort": "2023-09",
-      "statusName": "在库",
-      "statusDisplay": "在库",
-      "statusDate": "2023年9月19日",
+      "statusName": "即将出库",
+      "statusDisplay": "即将出库",
+      "statusDate": "2027年1月19日",
       "versions": [
         "PS4",
         "PS5"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/UP2320-PPSA03217_00-BACKBONEOPS5SIEA",
-      "color": 7
+      "color": 3
     },
     {
       "recordId": "recv83nQgyCsSN",
@@ -16167,14 +16167,14 @@
       "tier": 2,
       "month": "2022年5月",
       "monthSort": "2022-05",
-      "statusName": "即将出库",
-      "statusDisplay": "即将出库",
+      "statusName": "已出库",
+      "statusDisplay": "已出库",
       "statusDate": "2026年12月15日",
       "versions": [
         "PS4"
       ],
       "psstore": "https://store.playstation.com/zh-hans-hk/product/EP4389-CUSA11485_00-ASIA000000000000",
-      "color": 3
+      "color": 5
     },
     {
       "recordId": "recvozuy1rP5A9",
