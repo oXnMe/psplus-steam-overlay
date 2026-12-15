@@ -2,8 +2,8 @@ name: Sync Feishu PS Plus data
 
 on:
   schedule:
-    # Daily at 16:30 UTC (= 00:30 Beijing Time).
-    - cron: "30 16 * * *"
+    # Daily at 04:52 UTC (= 12:52 Beijing Time).
+    - cron: "52 4 * * *"
   workflow_dispatch:
     inputs:
       delay:
