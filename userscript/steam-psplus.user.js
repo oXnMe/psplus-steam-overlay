@@ -2,7 +2,7 @@
 // @name         Steam × PS Plus 会免游戏显示
 // @icon         https://raw.githubusercontent.com/oXnMe/psplus-steam-overlay/main/assets/icon.png
 // @namespace    https://github.com/oXnMe/psplus-steam-overlay
-// @version      1.3.0
+// @version      1.3.2
 // @description  在 Steam 显示 PS Plus 会免/入库状态。
 // @author       oXnMe
 // @license      MIT
@@ -13,7 +13,6 @@
 // @grant        GM_getValue
 // @grant        GM_deleteValue
 // @grant        GM_addStyle
-// @grant        GM_registerMenuCommand
 // @run-at       document-idle
 // @updateURL    https://raw.githubusercontent.com/oXnMe/psplus-steam-overlay/main/userscript/steam-psplus.user.js
 // @downloadURL  https://raw.githubusercontent.com/oXnMe/psplus-steam-overlay/main/userscript/steam-psplus.user.js
@@ -42,6 +41,11 @@ const PS_ICON_SM =
 const PS_ICON_MD =
   '<svg class="psplus-icon" viewBox="0 0 32 32" width="17" height="17" role="img" aria-label="PlayStation" fill="currentColor">' +
   '<path d="' + PS_LOGO_PATH + '"/>' +
+  "</svg>";
+
+const REFRESH_ICON =
+  '<svg class="psplus-refresh-icon" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' +
+  '<path d="M13.5 8a5.5 5.5 0 1 1-1.35-3.6L13.5 5.75M13.5 2.5v3.25h-3.25"/>' +
   "</svg>";
 
 const STATUS_DATE_LABEL = {
@@ -831,6 +835,63 @@ a.psplus-side-item:hover .psplus-side-arrow {
   background: #67c1f5;
   color: #ffffff !important;
 }
+.psplus-panel-empty {
+  padding: 18px 8px;
+  text-align: center;
+  font-size: 12px;
+  color: #8f98a0;
+}
+.psplus-panel-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 14px;
+  background: rgba(0, 0, 0, 0.24);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 11px;
+  color: #8f98a0;
+}
+.psplus-refresh-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border: 0;
+  border-radius: 2px;
+  background: rgba(103, 193, 245, 0.16);
+  color: #67c1f5;
+  font-size: 11px;
+  line-height: 18px;
+  cursor: pointer;
+  transition: background-color .14s ease, color .14s ease;
+}
+.psplus-refresh-btn:hover:not(:disabled) {
+  background: rgba(103, 193, 245, 0.3);
+  color: #ffffff;
+}
+.psplus-refresh-btn:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+.psplus-refresh-btn.psplus-refresh-ok {
+  color: #a4d007;
+}
+.psplus-refresh-btn.psplus-refresh-err {
+  color: #ff857a;
+}
+.psplus-refresh-icon {
+  display: block;
+  flex: 0 0 auto;
+}
+.psplus-refresh-btn.psplus-spinning .psplus-refresh-icon {
+  animation: psplus-spin .75s linear infinite;
+}
+@keyframes psplus-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
 `;
 
 function getIdsFromUrl(href) {
@@ -977,7 +1038,7 @@ function buildMaps(games) {
   return { app: app, sub: sub, bundle: bundle };
 }
 
-function fetchRemoteData(cachedObj, onFresh) {
+function fetchRemoteData(cachedObj, onFresh, forceBust) {
   return new Promise(function (resolve) {
     let settled = false;
     function finish(val) {
@@ -986,9 +1047,14 @@ function fetchRemoteData(cachedObj, onFresh) {
       resolve(val);
     }
 
+    const reqUrl = forceBust
+      ? CONFIG.RAW_URL + (CONFIG.RAW_URL.indexOf("?") === -1 ? "?t=" : "&t=") + Date.now()
+      : CONFIG.RAW_URL;
+
     GM_xmlhttpRequest({
       method: "GET",
-      url: CONFIG.RAW_URL,
+      url: reqUrl,
+      headers: forceBust ? { "Cache-Control": "no-cache" } : undefined,
       timeout: 10000,
       onload: function (res) {
         if (res.status === 200) {
@@ -996,9 +1062,9 @@ function fetchRemoteData(cachedObj, onFresh) {
             const data = JSON.parse(res.responseText);
             const remote = data.updatedAt || "";
             const local = cachedObj && cachedObj.data ? cachedObj.data.updatedAt || "" : "";
-            if (!cachedObj || remote !== local) {
+            if (forceBust || !cachedObj || remote !== local) {
               GM_setValue(CONFIG.CACHE_KEY, JSON.stringify({ ts: Date.now(), data: data }));
-              if (cachedObj && typeof onFresh === "function") {
+              if (!forceBust && cachedObj && typeof onFresh === "function") {
                 onFresh(data);
               }
             }
@@ -1007,13 +1073,13 @@ function fetchRemoteData(cachedObj, onFresh) {
           } catch (e) {
           }
         }
-        finish(cachedObj ? cachedObj.data : null);
+        finish(forceBust ? null : cachedObj ? cachedObj.data : null);
       },
       onerror: function () {
-        finish(cachedObj ? cachedObj.data : null);
+        finish(forceBust ? null : cachedObj ? cachedObj.data : null);
       },
       ontimeout: function () {
-        finish(cachedObj ? cachedObj.data : null);
+        finish(forceBust ? null : cachedObj ? cachedObj.data : null);
       },
     });
   });
@@ -1713,6 +1779,7 @@ function isOnlyOwnMutation(mutations) {
 
 let activeMaps = null;
 let activeSpotlight = null;
+let activeUpdatedAt = "";
 let bodyObserver = null;
 
 /* 顶部当期动态 */
@@ -2024,7 +2091,25 @@ function findHeaderActionHost() {
   return { host: menu, before: before || null };
 }
 
-function buildNavPanel(groups, totalCount) {
+function formatUpdatedAt(iso) {
+  if (!iso) return "";
+  const d = new Date(iso);
+  if (isNaN(d.getTime())) return String(iso).slice(0, 10);
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, "0");
+  const day = String(d.getDate()).padStart(2, "0");
+  return y + "-" + m + "-" + day;
+}
+
+function clearAppMetaCache() {
+  Object.keys(appMetaMem).forEach(function (k) {
+    delete appMetaMem[k];
+  });
+  appMetaLoaded = false;
+  GM_deleteValue(CONFIG.META_CACHE_KEY);
+}
+
+function buildNavPanel(groups, totalCount, refreshNotice) {
   const panel = document.createElement("div");
   panel.className = "psplus-nav-panel";
 
@@ -2036,15 +2121,24 @@ function buildNavPanel(groups, totalCount) {
   title.innerHTML = PS_ICON_SM + "<span>PlayStation Plus 当期动态</span>";
   head.appendChild(title);
 
-  const totalEl = document.createElement("span");
-  totalEl.className = "psplus-panel-total";
-  totalEl.textContent = "共 " + totalCount + " 款";
-  head.appendChild(totalEl);
+  if (totalCount > 0) {
+    const totalEl = document.createElement("span");
+    totalEl.className = "psplus-panel-total";
+    totalEl.textContent = "共 " + totalCount + " 款";
+    head.appendChild(totalEl);
+  }
 
   panel.appendChild(head);
 
   const body = document.createElement("div");
   body.className = "psplus-panel-body";
+
+  if (!groups.length) {
+    const empty = document.createElement("div");
+    empty.className = "psplus-panel-empty";
+    empty.textContent = "暂无当期会免或即将出入库动态";
+    body.appendChild(empty);
+  }
 
   groups.forEach(function (grp) {
     const sec = document.createElement("div");
@@ -2150,6 +2244,61 @@ function buildNavPanel(groups, totalCount) {
   });
 
   panel.appendChild(body);
+
+  const foot = document.createElement("div");
+  foot.className = "psplus-panel-foot";
+
+  const updEl = document.createElement("span");
+  const updDate = formatUpdatedAt(activeUpdatedAt);
+  updEl.textContent = updDate ? "数据更新：" + updDate : "本地缓存";
+  foot.appendChild(updEl);
+
+  const refreshBtn = document.createElement("button");
+  refreshBtn.type = "button";
+  refreshBtn.className = "psplus-refresh-btn";
+  refreshBtn.innerHTML = REFRESH_ICON + "<span>刷新数据</span>";
+  if (refreshNotice) {
+    refreshBtn.classList.add("psplus-refresh-ok");
+    const labelSpan = refreshBtn.querySelector("span");
+    if (labelSpan) labelSpan.textContent = refreshNotice;
+    setTimeout(function () {
+      refreshBtn.classList.remove("psplus-refresh-ok");
+      if (labelSpan) labelSpan.textContent = "刷新数据";
+    }, 2200);
+  }
+  refreshBtn.addEventListener("click", function (e) {
+    e.preventDefault();
+    e.stopPropagation();
+    if (refreshBtn.disabled) return;
+    refreshBtn.disabled = true;
+    refreshBtn.classList.remove("psplus-refresh-ok", "psplus-refresh-err");
+    refreshBtn.classList.add("psplus-spinning");
+    const labelSpan = refreshBtn.querySelector("span");
+    if (labelSpan) labelSpan.textContent = "刷新中...";
+
+    const prevUpdated = activeUpdatedAt;
+    GM_deleteValue(CONFIG.CACHE_KEY);
+    clearAppMetaCache();
+
+    fetchRemoteData(null, null, true).then(function (freshData) {
+      if (freshData && Array.isArray(freshData.games)) {
+        const notice = freshData.updatedAt && freshData.updatedAt !== prevUpdated ? "已更新" : "已是最新";
+        applyData(freshData, { keepPanelOpen: true, refreshNotice: notice });
+      } else {
+        refreshBtn.disabled = false;
+        refreshBtn.classList.remove("psplus-spinning");
+        refreshBtn.classList.add("psplus-refresh-err");
+        if (labelSpan) labelSpan.textContent = "刷新失败";
+        setTimeout(function () {
+          refreshBtn.classList.remove("psplus-refresh-err");
+          if (labelSpan) labelSpan.textContent = "刷新数据";
+        }, 2500);
+      }
+    });
+  });
+  foot.appendChild(refreshBtn);
+
+  panel.appendChild(foot);
   return panel;
 }
 
@@ -2167,12 +2316,15 @@ function positionNavPanel(btn, panel) {
 
 let navGlobalListenersBound = false;
 
-function renderNavSpotlight(groups, forceRebuild) {
-  if (!groups || !groups.length) return false;
+function renderNavSpotlight(groups, forceRebuild, opts) {
+  if (!groups) return false;
   if (!forceRebuild && document.querySelector(".psplus-nav-item")) return true;
 
   const target = findHeaderActionHost();
   if (!target || !target.host) return false;
+
+  const wasOpen = !!(opts && opts.keepPanelOpen);
+  const refreshNotice = (opts && opts.refreshNotice) || "";
 
   document.querySelectorAll(".psplus-nav-item, .psplus-nav-panel").forEach(function (el) {
     el.remove();
@@ -2200,14 +2352,12 @@ function renderNavSpotlight(groups, forceRebuild) {
   btn.innerHTML =
     PS_ICON_SM +
     '<span>PS Plus</span>' +
-    '<span class="' + countClasses.join(" ") + '">' +
-    totalCount +
-    "</span>" +
+    (totalCount > 0 ? '<span class="' + countClasses.join(" ") + '">' + totalCount + "</span>" : "") +
     (urgency.shortTag ? '<span class="psplus-nav-urgent-tag">· ' + urgency.shortTag + "</span>" : "") +
     '<span class="psplus-nav-caret">▾</span>';
   item.appendChild(btn);
 
-  const panel = buildNavPanel(groups, totalCount);
+  const panel = buildNavPanel(groups, totalCount, refreshNotice);
   document.body.appendChild(panel);
 
   function closePanel() {
@@ -2267,15 +2417,19 @@ function renderNavSpotlight(groups, forceRebuild) {
   } else {
     target.host.appendChild(item);
   }
+
+  if (wasOpen) {
+    openPanel();
+  }
   return true;
 }
 
-function mountSpotlights(groups, forceRebuild) {
-  if (!groups || !groups.length) return;
+function mountSpotlights(groups, forceRebuild, opts) {
+  if (!groups) return;
 
   function tryMount(tries) {
     tries = tries || 0;
-    if (renderNavSpotlight(groups, forceRebuild && tries === 0) || tries >= 20) return;
+    if (renderNavSpotlight(groups, forceRebuild && tries === 0, tries === 0 ? opts : null) || tries >= 20) return;
     setTimeout(function () {
       tryMount(tries + 1);
     }, 300);
@@ -2285,13 +2439,14 @@ function mountSpotlights(groups, forceRebuild) {
 
 function runDynamicScan(appMap) {
   scanCards(appMap);
-  if (activeSpotlight && activeSpotlight.length) {
+  if (activeSpotlight) {
     renderNavSpotlight(activeSpotlight, false);
   }
 }
 
-function applyData(data) {
+function applyData(data, opts) {
   if (!data || !data.games) return;
+  activeUpdatedAt = data.updatedAt || "";
   activeMaps = buildMaps(data.games);
   activeSpotlight = buildSpotlightGroups(data.games);
 
@@ -2302,7 +2457,7 @@ function applyData(data) {
   if (/^\/(?:app|sub|bundle)\//.test(location.pathname)) {
     renderStoreDetail(activeMaps.app, activeMaps.sub, activeMaps.bundle);
   }
-  mountSpotlights(activeSpotlight, true);
+  mountSpotlights(activeSpotlight, true, opts);
   scanCards(activeMaps.app);
 
   if (!bodyObserver && window.MutationObserver) {
@@ -2318,14 +2473,6 @@ function applyData(data) {
 
 (function () {
   GM_addStyle(CSS);
-
-  if (typeof GM_registerMenuCommand === "function") {
-    GM_registerMenuCommand("PS+ 强制刷新会免数据", function () {
-      GM_deleteValue(CONFIG.CACHE_KEY);
-      GM_deleteValue(CONFIG.META_CACHE_KEY);
-      location.reload();
-    });
-  }
 
   loadData(function (freshData) {
     applyData(freshData);
